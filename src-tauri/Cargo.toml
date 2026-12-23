@@ -28,7 +28,7 @@ regex = "1"
 hex = "0.4"
 csv = "1"
 rust_xlsxwriter = { version = "0.90", features = ["constant_memory"] }
-keyring = { version = "3", features = ["windows-native", "apple-native", "linux-native"] }
+keyring = { version = "3", features = ["windows-native", "apple-native", "linux-native-sync-persistent", "crypto-rust"] }
 
 tokio-postgres = "0.7"
 postgres-native-tls = "0.5"
